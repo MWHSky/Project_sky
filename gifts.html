@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #f9869d, #fa4c74);
+            color: #fff;
+        }
+
+        .title {
+            background-color: #ff4c4c;
+            color: white;
+            padding: 18px 25px;
+            font-size: 26px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(43, 42, 42, 0.3);
+        }
+
+        .cart-border {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #ffffff;      
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            color: #000;              
+        }
+                
+
+        .item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 18px;
+        }
+
+        .item img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        .item-details {
+            flex: 1;
+            margin-left: 20px;
+            color: #000;  
+        }
+
+        .item-details h3 {
+            margin: 0 0 8px;
+            font-size: 1.3em;
+        }
+
+        .quantity input {
+            width: 60px;
+            padding: 6px;
+            border-radius: 6px;
+            border: none;
+            margin-top: 5px;
+        }
+
+        .checkout {
+            display: block;
+            width: 220px;
+            margin: 35px auto 0 auto;
+            padding: 14px;
+            text-align: center;
+            background-color: #ff4c4c;
+            color: white;
+            font-size: 20px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .checkout:hover {
+            background-color: #fa2a2a;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="title">🛒 Your Cart</div>
+
+<div class="cart-border">
+
+    <div class="item">
+        <img src="https://www.unwraphappiness.in/cdn/shop/files/cop012.jpg?v=1728892370" alt="Gift hampers">
+        <div class="item-details">
+            <h3>Gift Hampers</h3>
+            $60
+            <div class="quantity">
+                Quantity: <input type="number" value="0">
+            </div>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFwrfTjUZMv1FcS-BrHMbdLRXzZumxKJoVkQ&s" alt="Toys">
+        <div class="item-details">
+            <h3>Toys</h3>
+            $15
+            <div class="quantity">
+                Quantity: <input type="number" value="0">
+            </div>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxXwLjQLf5nykm-jqWMP-Y4l0mWemX5NMm2A&s" alt="Stationary">
+        <div class="item-details">
+            <h3>Stationary</h3>
+            $20
+            <div class="quantity">
+                Quantity: <input type="number" value="0">
+            </div>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://i.ytimg.com/vi/Yy69Su-U-M0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDcpu2ZR67MTfNXwoauqRkK1bht_w" alt="Festive treats">
+        <div class="item-details">
+            <h3>Festive treats</h3>
+            $50
+            <div class="quantity">
+                Quantity: <input type="number" value="0">
+            </div>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://media-api.xogrp.com/images/b38b3da0-2d13-4ce7-b724-b49592445ace~rs_768.h-cr_0.0.1200.900" alt="Matching items">
+        <div class="item-details">
+            <h3>Matching items</h3>
+            $30
+            <div class="quantity">
+                Quantity: <input type="number" value="0">
+            </div>
+        </div>
+    </div>
+
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTip5olDNMAfpRtv_Fbayqma7offZSz0M0kOA&s" alt="Tech gifts">
+        <div class="item-details">
+            <h3>Tech gifts</h3>
+            $100
+            <div class="quantity">
+                Quantity: <input type="number" value="0">
+            </div>
+        </div>
+    </div>
+
+    <input type="button" value="Checkout" class="checkout">
+
+</div>
+
+</body>
+</html>

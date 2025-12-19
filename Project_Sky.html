@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas E-Commerce</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f9869d, #fa4c74);
+    color: #fff;
+}
+
+
+.christmas {
+    width: 100%;
+    height: 650px;
+    background-image: url('https://img1.wallspic.com/previews/3/6/9/8/78963/78963-winter-santa_claus-ded_moroz-christmas-cartoon-x750.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.christmas h1 {
+    font-size: 4.5em;
+    margin: 10px 0;
+}
+
+
+.christmas2 {
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.christmas2 img {
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.christmas2 h2 {
+    color: #00d9ff;
+}
+
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #ff4c4c;
+    color: #fff;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #fa2a2a;
+    transform: scale(1.05);
+}
+
+
+.pic123 {
+    padding: 50px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.pic123 a {
+    display: block;
+    width: 32%;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.pic1, .pic2, .pic3 {
+    position: relative;
+    width: 100%;
+    height: 250px;      
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.pic1:hover, .pic2:hover, .pic3:hover {
+    transform: translateY(-10px);
+}
+
+.pic1 img, .pic2 img, .pic3 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.text, .text2, .text3 {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3em;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.pic1:hover .text,
+.pic2:hover .text2,
+.pic3:hover .text3 {
+    opacity: 1;
+}
+
+
+footer {
+    padding: 40px;
+    text-align: center;
+    background: #ff4c4c;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="christmas">
+    <div>
+        <h3>December is here!</h3>
+        <h1>Merry Christmas & Happy Holidays!</h1>
+        <h3>Spread joy, love, and warmth this festive season.</h3>
+        <a href="#shop" class="button">Shop Now</a>
+    </div>
+</div>
+
+
+<div class="christmas2">
+    <img src="https://drawcartoonstyle.com/wp-content/uploads/2022/11/14-color-the-christmas-ornaments.jpg" alt="tree">
+    <div>
+        <h2>Donate & Gifts</h2>
+        <p>
+            Help those in need this Christmas. Your small act of kindness can make a big difference.
+        </p>
+        <a href="donate.html" class="button">Donate</a>
+    </div>
+</div>
+
+
+<div id="shop" class="pic123">
+
+    <a href="donate.html">
+        <div class="pic1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4WinOrQm_IRxSy0v7rLU-kg4yRIO4xBTDTg&s" alt="Charity">
+            <div class="text">Donate to Charity</div>
+        </div>
+    </a>
+
+    <a href="gifts.html">
+        <div class="pic2">
+            <img src="https://www.foodstoragemoms.com/wp-content/uploads/2014/12/In-Tough-Times-Do-We-Need-Or-Want-Christmas-Gifts-.jpeg" alt="Gifts">
+            <div class="text2">Gifts for Friends & Family</div>
+        </div>
+    </a>
+
+    <a href="new_year.html">
+        <div class="pic3">
+            <img src="https://www.igp.com/blog/wp-content/uploads/2017/12/Happy-New-Year-2016-Gifts-Ideas-for-Family-1024x778.jpg" alt="New Year">
+            <div class="text3">New Year Celebrations</div>
+        </div>
+    </a>
+
+</div>
+
+<footer>
+    &copy; 2025 Christmas Shop. All Rights Reserved.
+</footer>
+
+</body>
+</html>
